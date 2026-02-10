@@ -24,6 +24,7 @@ import com.afrunt.jach.domain.addenda.GeneralAddendaRecord;
 import com.afrunt.jach.domain.addenda.CORAddendaRecord;
 import com.afrunt.jach.domain.addenda.POSAddendaRecord;
 import com.afrunt.jach.domain.addenda.ReturnAddendaRecord;
+import com.afrunt.jach.domain.addenda.CCDAddenda05Record;
 import com.afrunt.jach.domain.addenda.iat.*;
 import com.afrunt.jach.domain.detail.*;
 import com.afrunt.jach.logic.ACHErrorMixIn;
@@ -82,7 +83,8 @@ public class ACH implements ACHErrorMixIn {
             CORAddendaRecord.class,
             ARCEntryDetail.class,
             DNEEntryDetail.class,
-            XCKEntryDetail.class
+            XCKEntryDetail.class,
+            CCDAddenda05Record.class
     )
     );
     private final ACHMetadataCollector metadataCollector;
